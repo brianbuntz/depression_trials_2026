@@ -196,6 +196,12 @@
   }
 
   .dash { color: var(--rule); }
+  .not-disclosed {
+    color: var(--accent);
+    font-style: italic;
+    font-size: 12px;
+    font-weight: 500;
+  }
 
   /* Caption / methodology notes */
   .table-notes {
@@ -275,14 +281,15 @@
     <th>Endpoint</th>
     <th>MADRS &Delta; vs Control</th>
     <th>Effect Size</th>
-    <th>Remission</th>
+    <th>Response (≥50%)</th>
+    <th>Remission (MADRS ≤10)</th>
     <th style="min-width:180px;">Key Context</th>
   </tr>
 </thead>
 <tbody>
 
   <!-- SECTION: Standard of Care Benchmarks -->
-  <tr class="section-head"><td colspan="11">Standard-of-Care Benchmarks</td></tr>
+  <tr class="section-head"><td colspan="12">Standard-of-Care Benchmarks</td></tr>
 
   <tr class="pop-meta">
     <td>
@@ -297,8 +304,9 @@
     <td>8 wks (typical)</td>
     <td><span class="dash">—</span></td>
     <td><span class="num-primary">SMD 0.30</span></td>
+    <td><span class="note">ORs 1.37–2.13</span></td>
     <td><span class="dash">—</span></td>
-    <td class="note">Largest AD meta-analysis. Modest average effect; high heterogeneity across compounds. ORs for response ranged 1.37–2.13.</td>
+    <td class="note">Largest AD meta-analysis. Modest average effect; high heterogeneity across compounds.</td>
   </tr>
 
   <tr class="pop-mdd">
@@ -314,6 +322,7 @@
     <td>12–14 wks</td>
     <td><span class="dash">—</span></td>
     <td><span class="dash">—</span></td>
+    <td><span class="num-secondary">~49%</span></td>
     <td><span class="num-primary">36.8%</span></td>
     <td class="note">Real-world pragmatic trial. No placebo arm. 2023 reanalysis (Pigott et al.) estimated true cumulative remission across all 4 steps at ~35% (HRSD) to ~41% (QIDS-SR), not 67% as originally reported.</td>
   </tr>
@@ -331,12 +340,13 @@
     <td>12–14 wks</td>
     <td><span class="dash">—</span></td>
     <td><span class="dash">—</span></td>
+    <td><span class="dash">—</span></td>
     <td><span class="num-primary">13–14%</span></td>
     <td class="note">After 2 failed treatments — functionally TRD. Relapse rates 40–71% at 12-month follow-up. Dropout increased to ~46% by Step 3.</td>
   </tr>
 
   <!-- SECTION: Rapid-Acting Interventions (Approved) -->
-  <tr class="section-head"><td colspan="11">Rapid-Acting Interventions (FDA-Approved)</td></tr>
+  <tr class="section-head"><td colspan="12">Rapid-Acting Interventions (FDA-Approved)</td></tr>
 
   <tr class="pop-trd">
     <td>
@@ -355,6 +365,7 @@
     </td>
     <td><span class="num-secondary">~0.30</span></td>
     <td><span class="dash">—</span></td>
+    <td><span class="dash">—</span></td>
     <td class="note">Only 1 of 3 short-term pivotal esketamine trials achieved statistically significant separation on primary endpoint (per FDA review). Both arms improved substantially due to new AD initiation. Twice-weekly dosing under supervision required.</td>
   </tr>
 
@@ -369,6 +380,7 @@
     <td style="text-align:right;">676</td>
     <td>Quetiapine XR (active comparator)</td>
     <td>Wk 8</td>
+    <td><span class="dash">—</span></td>
     <td><span class="dash">—</span></td>
     <td><span class="dash">—</span></td>
     <td><span class="num-primary">27.1% vs 17.6%</span><span class="ci">p=0.003</span></td>
@@ -389,11 +401,12 @@
     <td><span class="dash">—</span></td>
     <td><span class="num-primary">SMD 0.70</span></td>
     <td><span class="dash">—</span></td>
+    <td><span class="dash">—</span></td>
     <td class="note">Pooled across multiple RCTs. Rapid onset; effects typically wane within 1–2 weeks without repeated dosing. Single-infusion design.</td>
   </tr>
 
   <!-- SECTION: Psilocybin Pipeline -->
-  <tr class="section-head"><td colspan="11">Psilocybin-Based Interventions (Investigational)</td></tr>
+  <tr class="section-head"><td colspan="12">Psilocybin-Based Interventions (Investigational)</td></tr>
 
   <tr class="pop-trd">
     <td>
@@ -411,8 +424,9 @@
       <span class="ci">25mg vs 1mg; p<0.001</span>
     </td>
     <td><span class="num-secondary">d = 0.55</span></td>
+    <td><span class="num-secondary">37% vs 18%</span></td>
     <td><span class="num-secondary">29% vs 8%</span></td>
-    <td class="note">Three-arm dose-finding (25/10/1mg). Suicidal ideation in 25mg group drew scrutiny. Single supervised session (~6–8 hrs). Generated concern about modest TRD effect sizes.</td>
+    <td class="note">Three-arm dose-finding (25/10/1mg). Suicidal ideation in 25mg group drew scrutiny. Single supervised session (~6–8 hrs).</td>
   </tr>
 
   <tr class="pop-mdd">
@@ -431,14 +445,15 @@
       <span class="ci">95% CI: –17.5 to –7.2; p<0.001</span>
     </td>
     <td><span class="num-primary">d = 0.90</span></td>
+    <td><span class="dash">—</span></td>
     <td><span class="num-secondary">Sustained: 25% vs 9.1%</span><span class="ci">p=0.05</span></td>
-    <td class="note">MDD, not TRD — less refractory population. Largest psilocybin between-group MADRS Δ in RCT. Single 25mg dose with therapy support. Non-industry sponsor. Sustained remission defined as MADRS ≤10 maintained across visits.</td>
+    <td class="note">MDD, not TRD. Largest psilocybin between-group MADRS Δ in RCT. Single 25mg dose. Non-industry sponsor. Sustained remission = MADRS ≤10 maintained across visits.</td>
   </tr>
 
   <tr class="pop-trd today">
     <td>
       <span class="trial-name">COMP005 Phase 3 <span class="new-tag">2026</span></span>
-      <span class="trial-ref">Compass Pathways press release (June 2025); durability update (Feb. 17, 2026)</span>
+      <span class="trial-ref">Compass Pathways (June 2025); durability update (Feb. 17, 2026)</span>
     </td>
     <td>2025–26</td>
     <td class="compound">COMP360 psilocybin 25mg</td>
@@ -451,8 +466,9 @@
       <span class="ci">95% CI: –5.7 to –1.5; p<0.001</span>
     </td>
     <td><span class="dash">—</span></td>
-    <td><span class="num-secondary">25% clinically meaningful (≥25% MADRS reduction)</span></td>
-    <td class="note">First Phase 3 for a classic psychedelic. Single dose. Wk 26 data show durability in responders. Functional unblinding likely.</td>
+    <td class="not-disclosed">Not disclosed</td>
+    <td class="not-disclosed">Not disclosed</td>
+    <td class="note">First Phase 3 for a classic psychedelic. Single dose. Wk 26 durability in responders. <strong>Compass reports 25% achieved ≥25% MADRS reduction — a non-standard threshold, roughly half the conventional ≥50% response bar.</strong></td>
   </tr>
 
   <tr class="pop-trd today">
@@ -471,12 +487,13 @@
       <span class="ci">95% CI: –5.8 to –1.8; 25mg vs 1mg; p<0.001</span>
     </td>
     <td><span class="dash">—</span></td>
-    <td><span class="num-secondary">39% clinically meaningful (≥25% MADRS reduction)</span></td>
-    <td class="note">Largest psychedelic RCT to date. Two doses 3 weeks apart. Active comparator (1mg) may itself have some therapeutic effect — absolute MADRS change in 25mg arm is larger than Δ implies. NDA filing planned Q4 2026.</td>
+    <td class="not-disclosed">Not disclosed</td>
+    <td class="not-disclosed">Not disclosed</td>
+    <td class="note">Largest psychedelic RCT (N=581). Two doses 3 wks apart. Active comparator (1mg) may have some effect. <strong>Compass reports 39% achieved ≥25% MADRS reduction — a non-standard threshold.</strong> Standard response/remission rates not released. NDA planned Q4 2026.</td>
   </tr>
 
   <!-- SECTION: DMT Pipeline -->
-  <tr class="section-head"><td colspan="11">DMT-Based Interventions (Investigational)</td></tr>
+  <tr class="section-head"><td colspan="12">DMT-Based Interventions (Investigational)</td></tr>
 
   <tr class="pop-mdd today">
     <td>
@@ -494,8 +511,9 @@
       <span class="ci">95% CI: –13.62 to –1.08; p=0.023</span>
     </td>
     <td><span class="num-primary">d = 0.82</span></td>
+    <td><span class="num-secondary">35% vs 12%</span></td>
     <td><span class="num-secondary">29% vs 12%</span></td>
-    <td class="note">First placebo-controlled DMT RCT. 10-min IV infusion — far shorter sessions than psilocybin. Wide CIs reflect small N. MDD population (not TRD). Helus not advancing IV SPL026; data informs HLP004 program.</td>
+    <td class="note">First placebo-controlled DMT RCT. 10-min IV infusion — far shorter sessions than psilocybin. Wide CIs reflect small N. MDD (not TRD). Helus not advancing IV SPL026.</td>
   </tr>
 
   <tr class="pop-trd">
@@ -511,8 +529,9 @@
     <td>Day 7</td>
     <td><span class="dash">—</span><span class="ci">Open-label; no between-group Δ</span></td>
     <td><span class="num-secondary">g = 2.20 (within-subj)</span></td>
-    <td><span class="num-secondary">57% at Day 7</span></td>
-    <td class="note">GH Research (GHR). No control arm — within-subject effect sizes not comparable to between-group RCT data. Very small N. Dose-escalation design. 85.7% response rate at Day 7.</td>
+    <td><span class="num-secondary">85.7%</span><span class="ci">open-label</span></td>
+    <td><span class="num-secondary">57%</span><span class="ci">open-label</span></td>
+    <td class="note">GH Research. No control arm — within-subject data not comparable to between-group RCTs. N=14. Dose-escalation design.</td>
   </tr>
 
 </tbody>
@@ -532,7 +551,7 @@
 
   <p><strong>Sample size &amp; confidence.</strong> Small Phase 2a trials (SPL026, N=34; GH Research, N=14) produce wide confidence intervals and should be interpreted as proof-of-concept signals, not definitive efficacy estimates. The Phase 3 COMP360 trials (N=258 and N=581) provide substantially more statistical power.</p>
 
-  <p style="margin-top:12px; padding-top:8px; border-top:1px solid var(--rule);"><strong>MADRS scale:</strong> Montgomery–Åsberg Depression Rating Scale. 10 items, scored 0–60 (higher = more severe). Remission typically defined as MADRS ≤10. Response typically defined as ≥50% reduction from baseline. Clinically meaningful change thresholds vary; Compass uses ≥25% reduction in its Phase 3 reporting. &nbsp;|&nbsp; <strong>SMD / Cohen's d / Hedges' g:</strong> Standardized effect size measures; values of 0.2, 0.5, and 0.8 are conventionally considered small, medium, and large, respectively. Between-group and within-subject effect sizes are not interchangeable.</p>
+  <p style="margin-top:12px; padding-top:8px; border-top:1px solid var(--rule);"><strong>MADRS scale:</strong> Montgomery–Åsberg Depression Rating Scale. 10 items, scored 0–60 (higher = more severe). &nbsp;|&nbsp; <strong>Response (≥50%):</strong> Standard threshold across the depression literature — a ≥50% reduction in MADRS from baseline. &nbsp;|&nbsp; <strong>Remission (MADRS ≤10):</strong> Near-absence of symptoms; considered the clinical gold standard. &nbsp;|&nbsp; <strong><em>Not disclosed</em></strong> indicates the trial sponsor reported neither standard response (≥50%) nor remission (MADRS ≤10) rates. Compass Pathways reports a non-standard ≥25% MADRS reduction threshold, which is noted in the Key Context column but excluded from the Response column to preserve cross-trial comparability. &nbsp;|&nbsp; <strong>SMD / Cohen's d / Hedges' g:</strong> Standardized effect size measures; values of 0.2, 0.5, and 0.8 are conventionally considered small, medium, and large, respectively. Between-group and within-subject effect sizes are not interchangeable.</p>
 </div>
 
 <footer>
